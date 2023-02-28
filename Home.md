@@ -10,4 +10,4 @@ Home: A very simple UI with fun graphics and easy-to-understand instructions. A 
 
 Add/Edit observation page: The App can enter data in various forms (checkbox, drop-down, enter numbers and comments, etc).
 
-`https://github.com/emilyayu/Citizen-Science-App-for-Kids`
+[Admin Portal](https://github.com/emilyayu/Citizen-Science-App-for-Kids)
